@@ -75,7 +75,7 @@ These come from CLAUDE.md. Each one has a test that must pass before its feature
 - **Backend:** Express, TypeScript in `apps/api/`. Owns auth, uploads, ingestion, retrieval, and chat.
 - **Database:** PostgreSQL with `pgvector` for embeddings. Postgres full-text search is planned for the hybrid-search slice.
 - **Core tables (planned):** `users`, `documents` (one per logical document per user), `document_versions` (file path, `is_active`, upload time), `chunks` (version id, page, text, token count, embedding, table-header reference).
-- **LLM:** Claude via the Anthropic API for grounded answers. Embedding provider to be chosen (see open questions).
+- **LLM:** Google Gemini API for grounded answers (key in `GEMINI_API_KEY`). Embedding provider to be chosen (see open questions).
 
 ## 8. Feature slices
 
