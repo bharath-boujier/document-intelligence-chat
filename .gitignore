@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets and local config. Never commit these.
+.env
+.env.*
+!.env.example
+
+# Uploaded documents (added in a later step)
+server/data/
+
+# OS and editor files
+.DS_Store

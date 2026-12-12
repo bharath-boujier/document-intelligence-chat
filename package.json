@@ -1,0 +1,18 @@
+{
+  "name": "viralens-docs-chat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Chat with your documents: RAG app (Next.js + Express + Postgres/pgvector)",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "db:up": "docker compose up -d --wait db",
+    "db:down": "docker compose down",
+    "dev": "npm run db:up && concurrently -n api,web -c blue,magenta \"npm run dev -w apps/api\" \"npm run dev -w apps/web\"",
+    "typecheck": "npm run typecheck -w apps/api && npm run typecheck -w apps/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
